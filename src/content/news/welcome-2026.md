@@ -18,13 +18,13 @@ updatedAt: 2026-11-28T16:41:00.000+07:00
 
 Đằng sau mỗi hạt cà phê là câu chuyện về vùng đất, người nông dân và quá trình lao động bềnbỉ qua từng mùa vụ. Tại Ea Kiết, cà phê không chỉ là cây trồng chủ lực mà còn gắnliền với sinh kế và hoạt động sản xuất của nhiều hộ gia đình.
 
- Trên những vườn cà phê, người nông dân chăm sóc cây trồng, theo dõi mùa vụ và thu hoạchthành quả lao động của mình. Đây chính là nền tảng hình thành vùng nguyên liệu, tạo nguồn cung cho hoạt động sản xuất, chế biến và phát triển sản phẩm cà phê của Hợp tác xã Nông nghiệp Dịch vụ Công bằng Ea Kiết.
+ Trên những vườn cà phê, người nông dân chăm sóc cây trồng, theo dõi mùa vụ và thu hoạch thành quả lao động của mình. Đây chính là nền tảng hình thành vùng nguyên liệu, tạo nguồn cung cho hoạt động sản xuất, chế biến và phát triển sản phẩm cà phê của Hợp tác xã Nông nghiệp Dịch vụ Công bằng Ea Kiết.
 
- Với định hướngphát triển lâu dài, HTX chú trọng tổ chức vùng nguyên liệu thông qua sự thamgia của các thành viên chính thức và các hộ nông dân liên kết.
+ Với định hướngphát triển lâu dài, HTX chú trọng tổ chức vùng nguyên liệu thông qua sự tham gia của các thành viên chính thức và các hộ nông dân liên kết.
 
 **2. Người nông dân – Trung tâm của vùng nguyên liệu**
 
-Phát triểnvùng nguyên liệu không chỉ là mở rộng diện tích canh tác mà còn là quá trìnhxây dựng mối liên kết giữa HTX và người sản xuất.
+Phát triển vùng nguyên liệu không chỉ là mở rộng diện tích canh tác mà còn là quá trìnhxây dựng mối liên kết giữa HTX và người sản xuất.
 
 Thông qua mô hình hợp tác, các hộ nông dân có cơ hội tham gia vào một hệ thống sản xuất có tổ chức, từng bước gắn hoạt động canh tác với yêu cầu về chất lượng, truy xuất nguồn gốc và định hướng thị trường.
 
@@ -60,7 +60,7 @@ Sự phát triểncủa vùng nguyên liệu vì vậy cần đi cùng với tr�
 
 **6. Hướng đến tương lai của vùng cà phê Ea Kiết**
 
-Từ quy mô185,2 ha vùng nguyên liệu đầu năm 2026 đến 248,4 ha sau khi hoàn thành kết nạpthêm thành viên, HTX Ea Kiết đang từng bước mở rộng quy mô sản xuất và củng cốnăng lực cung ứng.
+Từ quy mô185,2 ha vùng nguyên liệu đầu năm 2026 đến 248,4 ha sau khi hoàn thành kết nạpthêm thành viên, HTX Ea Kiết đang từng bước mở rộng quy mô sản xuất và củng cố năng lực cung ứng.
 
 Hành trìnhnày không chỉ được đo bằng diện tích hay sản lượng, mà còn bằng sự tham gia củangười nông dân, sự gắn kết trong tổ chức sản xuất, chất lượng sản phẩm và những giá trị được tạo ra cho cộng đồng.
 
