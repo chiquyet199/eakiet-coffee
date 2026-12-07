@@ -52,7 +52,7 @@ Mỗi công đoạntrong hành trình này đều có vai trò riêng, góp ph�
 
 Đối với HTX,phát triển cà phê không chỉ hướng đến sản lượng và thị trường mà còn đặt trọngtâm vào giá trị dành cho người sản xuất và cộng đồng.
 
-Thông qua địnhhướng thương mại công bằng Fairtrade, HTX hướng đến việc tăng cường sự tham giacủa nông dân, cải thiện cơ hội tiếp cận thị trường và thúc đẩy các hoạt độngphát triển cộng đồng.
+Thông qua địnhhướng thương mại công bằng Fairtrade, HTX hướng đến việc tăng cường sự tham giacủa nông dân, cải thiện cơ hội tiếp cận thị trường và thúc đẩy các hoạt động phát triển cộng đồng.
 
 Sự phát triểncủa vùng nguyên liệu vì vậy cần đi cùng với trách nhiệm trong sản xuất, sử dụngtài nguyên và bảo vệ môi trường.
 
