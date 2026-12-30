@@ -3,7 +3,7 @@ title: Bài số 2
 category: kien-thuc
 excerpt: Tôi đang thử viết bài số 2
 featuredImage: /images/uploads/logo.jpg
-author: HTX Công Bằng Ea Kiết
+author: HTX Công bằng Ea Kiết
 publishedDate: 2026-02-01T00:00:00.000Z
 published: true
 tags: []

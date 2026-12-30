@@ -51,7 +51,7 @@ async function sendNotification(env: Env, lead: Record<string, string>, origin: 
   ].filter(Boolean);
   const domain = from.split('@')[1] ?? 'localhost';
   const raw = [
-    `From: =?UTF-8?B?${base64Utf8('Website HTX Công Bằng Ea Kiết')}?= <${from}>`,
+    `From: =?UTF-8?B?${base64Utf8('Website HTX Công bằng Ea Kiết')}?= <${from}>`,
     `To: ${to}`,
     // Replying to the notification goes straight to the customer when they left an email.
     ...(lead.email ? [`Reply-To: ${lead.email}`] : []),

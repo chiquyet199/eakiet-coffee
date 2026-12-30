@@ -4,15 +4,15 @@
   "heroPoster": "",
   "metrics": [
     {
-      "value": "~180  ha",
+      "value": "179,55 ha",
       "label": "HTX Quản lý theo chứng nhận Fairtrade"
     },
     {
-      "value": "~ 50 ha",
+      "value": "49,1 ha",
       "label": "Thành viên liên kết"
     },
     {
-      "value": "860+",
+      "value": "~857",
       "label": "Tấn/năm (bình quân 3,75 tấn/ha)"
     },
     {
@@ -20,7 +20,7 @@
       "label": "Thu hái chín"
     }
   ],
-  "aboutPreview": "Hợp tác xã Nông nghiệp – Dịch vụ Công Bằng Ea Kiết liên kết các nông hộ trồng cà phê trên vùng đất bazan Tây Nguyên, hỗ trợ kỹ thuật canh tác, bao tiêu sản phẩm và cùng nhau nâng cao giá trị hạt cà phê Việt.",
+  "aboutPreview": "Hợp tác xã Nông nghiệp Dịch vụ Công bằng Ea Kiết liên kết các nông hộ trồng cà phê trên vùng đất bazan Tây Nguyên, hỗ trợ kỹ thuật canh tác, bao tiêu sản phẩm và cùng nhau nâng cao giá trị hạt cà phê Việt.",
   "processSteps": [
     {
       "title": "Canh tác",

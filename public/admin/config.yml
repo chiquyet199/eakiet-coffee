@@ -199,6 +199,7 @@ collections:
         format: json
         fields:
           - { label: Số điện thoại / Hotline, name: phone, widget: string, hint: "VD: 0909 620 992 — dùng cho nút Gọi và Zalo trên toàn website." }
+          - { label: Số điện thoại thứ hai (không bắt buộc), name: phone2, widget: string, required: false, hint: "VD: 0909 620 992 — hiển thị ở chân trang và trang Liên hệ." }
           - { label: Số Zalo (để trống = dùng số điện thoại), name: zalo, widget: string, required: false }
           - { label: Email liên hệ, name: email, widget: string, pattern: ['^[^\s@]+@[^\s@]+\.[^\s@]+$', "Email không hợp lệ"] }
           - label: Email nhận thông báo yêu cầu (để trống = dùng email liên hệ)

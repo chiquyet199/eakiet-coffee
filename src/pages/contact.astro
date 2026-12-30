@@ -31,6 +31,7 @@ const tel = CONTACT.tel;
         <div class="rounded-xl bg-leaf-700 p-6 text-white">
           <h2 class="font-sans text-lg font-semibold">Hotline / Zalo Ban quản lý</h2>
           <a href={tel} class="mt-2 block font-serif text-2xl font-bold">{CONTACT.phone}</a>
+          {CONTACT.second && <a href={CONTACT.second.tel} class="mt-1 block font-serif text-2xl font-bold">{CONTACT.second.phone}</a>}
           <div class="mt-4 flex flex-wrap gap-3">
             <a href={tel} class="rounded-lg bg-ripe-500 px-4 py-2 text-sm font-semibold hover:bg-ripe-600">Gọi ngay</a>
             <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" class="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[#0068ff] hover:bg-leaf-50">

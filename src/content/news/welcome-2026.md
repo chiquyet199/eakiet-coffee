@@ -6,11 +6,11 @@ excerpt: Từ những vườn cà phê của người nông dân đến vùng ng
   trình phát triển cà phê bền vững được xây dựng trên nền tảng liên kết sản
   xuất, nâng cao chất lượng và đồng hành cùng người trồng cà phê.
 featuredImage: /images/uploads/ek_img-8-.jpg
-author: HTX Công Bằng Ea Kiết
+author: HTX Công bằng Ea Kiết
 publishedDate: 2026-02-01T00:00:00.000Z
 published: true
 tags:
-  - tag: Vùng nguyên liệu
+  - Vùng nguyên liệu
 createdAt: 2026-11-28T16:41:00.000+07:00
 updatedAt: 2026-11-28T16:41:00.000+07:00
 ---
@@ -34,7 +34,7 @@ HTX xác địnhngười nông dân là trung tâm của chuỗi giá trị cà 
 
 Trong năm 2026, HTX đã hoàn thành việc kết nạp thêm các thành viên mới, nâng tổng số thành viên tham gia vào hợp tác xã là 99 hộ thành viên
 
-Sau khi mở rộng, tổng diện tích vùng nguyên liệu do HTX quản lý đạt khoảng 228,65 ha, với sản lượng bình quân là 3,75 ha, HTX có năng lực cung ứng 857,5 tấn cà phê chứng nhận Fairtrade.
+Sau khi mở rộng, tổng diện tích vùng nguyên liệu do HTX quản lý đạt khoảng 228,65 ha, với sản lượng bình quân là 3,75 tấn/ha, HTX có năng lực cung ứng 857,5 tấn cà phê chứng nhận Fairtrade.
 
 Đây là dấu mốc quan trọng, thể hiện sự mở rộng mạng lưới liên kết sản xuất, tăng cường sự tham gia của người nông dân và nâng cao khả năng chủ động nguồn cung của HTX, góp phần củng cố mối liên kết giữa người sản xuấtvà HTX, tạo điều kiện thuận lợi hơn cho hoạt động tổ chức thu mua và phát triểnchuỗi giá trị cà phê.
 
@@ -60,7 +60,7 @@ Sự phát triểncủa vùng nguyên liệu vì vậy cần đi cùng với tr�
 
 **6. Hướng đến tương lai của vùng cà phê Ea Kiết**
 
-Từ quy mô185,2 ha vùng nguyên liệu đầu năm 2026 đến 248,4 ha sau khi hoàn thành kết nạpthêm thành viên, HTX Ea Kiết đang từng bước mở rộng quy mô sản xuất và củng cố năng lực cung ứng.
+Từ quy mô185,2 ha vùng nguyên liệu đầu năm 2026 đến 228,65 ha sau khi hoàn thành kết nạpthêm thành viên, HTX Ea Kiết đang từng bước mở rộng quy mô sản xuất và củng cố năng lực cung ứng.
 
 Hành trìnhnày không chỉ được đo bằng diện tích hay sản lượng, mà còn bằng sự tham gia củangười nông dân, sự gắn kết trong tổ chức sản xuất, chất lượng sản phẩm và những giá trị được tạo ra cho cộng đồng.
 

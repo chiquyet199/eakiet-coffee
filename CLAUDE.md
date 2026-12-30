@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Website of Hợp tác xã Nông nghiệp – Dịch vụ Công Bằng Ea Kiết ("HTX Công Bằng Ea Kiết", repo name eakiet-coffee) —
+Website of Hợp tác xã Nông nghiệp Dịch vụ Công bằng Ea Kiết ("HTX Công bằng Ea Kiết", repo name eakiet-coffee) —
 a coffee co-operative's B2B-leaning marketing site (products, process, news, certifications, quote/contact forms).
 Astro 5 + Tailwind, built with the Cloudflare adapter and deployed to Cloudflare Workers via Wrangler.
 Content is authored by non-developers through Decap CMS, which commits Markdown/JSON straight to `main`.
@@ -107,7 +107,7 @@ Headings use `font-serif` (Merriweather), body `font-sans` (Be Vietnam Pro), loa
   unused; follow the relative style unless converting the whole codebase.
 - `public/sitemap.xml` is hand-maintained and lists only the top-level pages — product and news detail URLs
   are not in it. Adding a new top-level route means editing that file by hand.
-- **Contact details have one source: `src/data/site.json`** (phone, Zalo, email, notify email, hours, tax code,
+- **Contact details have one source: `src/data/site.json`** (phone, optional second phone, Zalo, email, notify email, hours, tax code,
   representative, addresses, map location, social links), editable in Decap under "Cài đặt → Thông tin liên hệ &
   pháp lý". `src/utils/constants.ts` validates it with Zod at build time and derives `CONTACT.tel`, `ZALO_URL`
   (`zalo.me/84…` from the phone unless `zalo` is set) and `LEAD_NOTIFY_EMAIL`. Never hardcode a phone/email in a
